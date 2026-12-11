@@ -26,7 +26,8 @@ pipeline {
 
     environment {
         // Минимальное покрытие строк: 80 %.
-        JACOCO_MIN_LINE_COVERAGE = '0.80'
+        // Негативный сценарий: временно установить 0.99.
+        JACOCO_MIN_LINE_COVERAGE = '0.99'
     }
 
     stages {
