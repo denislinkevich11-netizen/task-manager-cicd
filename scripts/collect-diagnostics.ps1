@@ -57,7 +57,7 @@ Copy-IfExists -Source (Join-Path $RepoRoot 'maven-build.log') -Destination $diag
 Copy-IfExists -Source (Join-Path $RepoRoot 'target\surefire-reports') -Destination $diag
 Copy-IfExists -Source (Join-Path $RepoRoot 'target\failsafe-reports') -Destination $diag
 Copy-IfExists -Source (Join-Path $RepoRoot 'target\site\jacoco') -Destination $diag
-Copy-IfExists -Source (Join-Path $RepoRoot 'target\site\surefire-report.html') -Destination $diag
+Copy-IfExists -Source (Join-Path $RepoRoot 'target\reports') -Destination $diag
 
 # ---------------------------------------------------------------
 # Summary of failed and errored tests

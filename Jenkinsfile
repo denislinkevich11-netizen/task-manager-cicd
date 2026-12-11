@@ -91,7 +91,7 @@ pipeline {
             ])
 
             archiveArtifacts(
-                artifacts: 'target/surefire-reports/**,target/failsafe-reports/**,target/site/**',
+                artifacts: 'target/surefire-reports/**,target/failsafe-reports/**,target/reports/**,target/site/**',
                 allowEmptyArchive: true
             )
         }
