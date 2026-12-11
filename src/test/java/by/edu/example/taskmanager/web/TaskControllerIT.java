@@ -67,7 +67,8 @@ class TaskControllerIT {
                 "/api/tasks", new CreateTaskRequest("Default priority", "", null), Task.class);
         assertEquals(HttpStatus.CREATED, response.getStatusCode());
         assertNotNull(response.getBody());
-        assertEquals(TaskPriority.NORMAL, response.getBody().priority());
+        // Негативный сценарий: намеренно неверное ожидание.
+        assertEquals(TaskPriority.HIGH, response.getBody().priority());
     }
 
     @Test
