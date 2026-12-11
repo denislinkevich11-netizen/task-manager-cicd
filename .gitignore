@@ -1,0 +1,25 @@
+# Сборка Maven
+target/
+maven-build.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse / VS Code
+.classpath
+.project
+.settings/
+.vscode/
+
+# ОС и временные файлы
+Thumbs.db
+.DS_Store
+*.tmp
+*.log
+
+# Локальные файлы окружения
+.env
